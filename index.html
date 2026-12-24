@@ -30,6 +30,7 @@
         <a href="#quickstart" class="nav-link">Quick Start</a>
         <a href="#kafka-logger" class="nav-link">kafka-logger</a>
         <a href="#kafka-filter" class="nav-link">kafka-filter</a>
+        <a href="#configuration" class="nav-link">Config</a>
         <a href="#contracts" class="nav-link">JSON Contracts</a>
         <a href="#supervisor" class="nav-link">Production</a>
       </nav>
@@ -71,6 +72,7 @@
       <a href="#quickstart" class="block rounded-lg px-3 py-2 hover:bg-emerald-500/10">Quick Start</a>
       <a href="#kafka-logger" class="block rounded-lg px-3 py-2 hover:bg-emerald-500/10">mimon/kafka-logger</a>
       <a href="#kafka-filter" class="block rounded-lg px-3 py-2 hover:bg-emerald-500/10">mimon/kafka-filter</a>
+      <a href="#configuration" class="block rounded-lg px-3 py-2 hover:bg-emerald-500/10">Configuration Reference</a>
       <a href="#contracts" class="block rounded-lg px-3 py-2 hover:bg-emerald-500/10">Open JSON Contracts</a>
       <a href="#supervisor" class="block rounded-lg px-3 py-2 hover:bg-emerald-500/10">Production</a>
     </div>
@@ -239,15 +241,28 @@
     <!-- Package 01: mimon/kafka-logger -->
     <section id="kafka-logger" class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/30">
       <div class="section-container">
-        <div class="max-w-3xl">
-          <span class="pkg-badge">Package 01</span>
-          <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-            mimon/kafka-logger
-          </h2>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
-            Zero-config Laravel telemetry package for structured Kafka logging, automatic auth &amp;
-            exception capture, 1.5s error burst deduplication, secret redaction, and lean Pulse APM.
-          </p>
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-3xl">
+            <span class="pkg-badge">Package 01</span>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+              mimon/kafka-logger
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+              Zero-config Laravel telemetry package for structured Kafka logging, automatic auth &amp;
+              exception capture, 1.5s error burst deduplication, secret redaction, and lean Pulse APM.
+            </p>
+          </div>
+          <a
+            href="https://github.com/FumI4096/kafka-logger"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="repo-link shrink-0"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+            </svg>
+            <span>FumI4096/kafka-logger</span>
+          </a>
         </div>
 
         <div class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
@@ -305,17 +320,30 @@
     <!-- Package 02: mimon/kafka-filter -->
     <section id="kafka-filter" class="border-t border-slate-200/80 dark:border-slate-800/80">
       <div class="section-container">
-        <div class="max-w-3xl">
-          <span class="pkg-badge">Package 02</span>
-          <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-            mimon/kafka-filter
-          </h2>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
-            Rule-driven Kafka payload filter &amp; field projector supporting nested lists and dynamic keyed
-            maps. Works <strong>standalone</strong> with full Filament v3–v5 CRUD, or in
-            <strong>consumer mode</strong> syncing rules from <code>kafka.filter-rules</code> under group
-            <code data-snippet="group-id" class="text-emerald-700 dark:text-emerald-300">BILLING_API.kafka-filter-sync</code>.
-          </p>
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-3xl">
+            <span class="pkg-badge">Package 02</span>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+              mimon/kafka-filter
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+              Rule-driven Kafka payload filter &amp; field projector supporting nested lists and dynamic keyed
+              maps. Works <strong>standalone</strong> with full Filament v3–v5 CRUD, or in
+              <strong>consumer mode</strong> syncing rules from <code>kafka.filter-rules</code> under group
+              <code data-snippet="group-id" class="text-emerald-700 dark:text-emerald-300">BILLING_API.kafka-filter-sync</code>.
+            </p>
+          </div>
+          <a
+            href="https://github.com/FumI4096/kafka-filter"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="repo-link shrink-0"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+            </svg>
+            <span>FumI4096/kafka-filter</span>
+          </a>
         </div>
 
         <div class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
@@ -343,6 +371,55 @@
           </div>
           <pre class="code-pre"><code id="filter-filament" data-snippet="filament-plugin"></code></pre>
         </div>
+      </div>
+    </section>
+
+    <!-- Detailed Configuration Reference -->
+    <section id="configuration" class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/30">
+      <div class="section-container">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-2xl">
+            <span class="section-eyebrow">Full Reference</span>
+            <h2 class="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+              Configuration Reference
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+              Every setting works out of the box with sensible defaults. Publish the config file or override any
+              key in <code>.env</code> when you need fine-grained tuning.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Package configuration tabs">
+            <button type="button" role="tab" data-config-tab="logger" aria-selected="true" class="config-tab is-active">
+              mimon/kafka-logger
+            </button>
+            <button type="button" role="tab" data-config-tab="filter" aria-selected="false" class="config-tab">
+              mimon/kafka-filter
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-12">
+          <div class="lg:col-span-7 code-card">
+            <div class="code-card-header">
+              <span>Publish Config (<code id="config-publish-path">config/kafka-logger.php</code>)</span>
+              <button type="button" data-copy-target="config-publish-cmd" class="copy-btn">Copy</button>
+            </div>
+            <pre class="code-pre"><code id="config-publish-cmd"></code></pre>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col justify-center">
+            <label for="config-search" class="form-label">Filter Settings</label>
+            <input
+              id="config-search"
+              type="search"
+              placeholder="Search env var, key, or description (e.g. pulse, dedup, sync)..."
+              class="form-control text-xs"
+            />
+          </div>
+        </div>
+
+        <div id="config-reference-body" class="mt-6 space-y-5"></div>
       </div>
     </section>
 
@@ -410,9 +487,45 @@
     </section>
   </main>
 
-  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 py-8 text-center text-xs text-slate-500 dark:text-slate-400">
-    <div class="mx-auto max-w-7xl px-4">
-      Mimon Kafka Suite &bull; Open-Source Laravel Packages for Apache Kafka, Redpanda, Confluent Cloud &amp; AWS MSK
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/70 dark:bg-slate-950 py-10">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-xs text-slate-500 dark:text-slate-400 sm:flex-row sm:px-6 lg:px-8">
+      <div class="text-center sm:text-left">
+        <p class="font-semibold text-slate-700 dark:text-slate-200">
+          &copy; 2026 Mimon (FumI4096). Released under the MIT License.
+        </p>
+        <p class="mt-1">
+          Open-Source Laravel Packages for Apache Kafka, Redpanda, Confluent Cloud &amp; AWS MSK.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 font-mono">
+        <a
+          href="https://github.com/FumI4096/kafka-logger"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-emerald-600 dark:hover:text-emerald-400 transition"
+        >
+          kafka-logger
+        </a>
+        <span class="text-slate-300 dark:text-slate-700">&bull;</span>
+        <a
+          href="https://github.com/FumI4096/kafka-filter"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-emerald-600 dark:hover:text-emerald-400 transition"
+        >
+          kafka-filter
+        </a>
+        <span class="text-slate-300 dark:text-slate-700">&bull;</span>
+        <a
+          href="https://github.com/FumI4096/Kafka-docs"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-emerald-600 dark:hover:text-emerald-400 transition"
+        >
+          Docs Repo
+        </a>
+      </div>
     </div>
   </footer>
 
