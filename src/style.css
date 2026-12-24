@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  code,
+  pre {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply rounded-lg border border-transparent px-3 py-1.5 text-slate-600 transition
+           hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400;
+  }
+
+  .nav-link.active {
+    @apply border-emerald-500/35 bg-emerald-500/10 text-emerald-600
+           dark:border-emerald-400/35 dark:bg-emerald-500/15 dark:text-emerald-400;
+  }
+
+  .section-container {
+    @apply mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8;
+  }
+
+  .section-eyebrow {
+    @apply font-mono text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400;
+  }
+
+  .pkg-badge {
+    @apply inline-flex items-center rounded-full bg-emerald-500/10 px-3 py-1
+           font-mono text-xs font-bold text-emerald-700 dark:text-emerald-300;
+  }
+
+  .feature-card {
+    @apply rounded-2xl border border-slate-200 bg-white/90 p-5 shadow-sm
+           dark:border-emerald-500/20 dark:bg-slate-900/80;
+  }
+
+  .default-tile {
+    @apply rounded-xl border border-slate-200/80 p-3.5 dark:border-slate-800;
+  }
+
+  .form-label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300;
+  }
+
+  .form-control {
+    @apply mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5
+           font-mono text-sm text-slate-900 focus:border-emerald-500 focus:outline-none
+           focus:ring-2 focus:ring-emerald-500/20 dark:border-slate-700 dark:bg-slate-950
+           dark:text-slate-100;
+  }
+
+  .code-card {
+    @apply overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 text-slate-100
+           shadow-lg dark:border-slate-800;
+  }
+
+  .code-card-accent {
+    @apply overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 text-slate-100
+           shadow-lg dark:border-emerald-500/20;
+  }
+
+  .code-card-header {
+    @apply flex items-center justify-between border-b border-slate-800 px-4 py-2.5
+           font-mono text-xs text-slate-400;
+  }
+
+  .copy-btn {
+    @apply cursor-pointer rounded-lg border border-slate-700 px-2.5 py-1
+           text-[11px] font-semibold text-slate-300 transition
+           hover:border-emerald-500/50 hover:text-emerald-300;
+  }
+
+  .copy-btn.is-copied {
+    @apply border-emerald-500/50 text-emerald-400;
+  }
+
+  .code-pre {
+    @apply overflow-x-auto p-4 text-xs leading-relaxed text-slate-200;
+  }
+
+  .code-pre-emerald {
+    @apply overflow-x-auto p-4 text-xs leading-relaxed text-emerald-300;
+  }
+
+  .code-pre-json {
+    @apply overflow-x-auto p-4 text-[11px] leading-relaxed text-emerald-300;
+  }
+
+  .inline-pill {
+    @apply rounded bg-emerald-500/10 px-1.5 py-0.5 text-emerald-700 dark:text-emerald-300;
+  }
+}
+
+.cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 185, 129, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 185, 129, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.dark .cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 185, 129, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 185, 129, 0.08) 1px, transparent 1px);
+}
